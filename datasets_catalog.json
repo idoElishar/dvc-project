@@ -1,0 +1,8 @@
+[
+   {
+    "name": "apartments_prices",
+    "description": "dataset of apartment sizes and prices",
+    "path": "source_datasets/apartments_prices.csv"
+  }
+
+]

@@ -1,0 +1,6 @@
+Number of rows: 5
+Columns: ['size', 'price']
+Average size: 50.0
+Average price: 464000.0
+Min price: 300000
+Max price: 620000

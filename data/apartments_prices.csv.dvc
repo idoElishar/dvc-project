@@ -1,0 +1,5 @@
+outs:
+- md5: f996d2f11ef15caedd3f12e2793176d9
+  size: 65
+  hash: md5
+  path: apartments_prices.csv
